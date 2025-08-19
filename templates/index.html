@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalixis | Data. Strategy. Growth.</title>
+  <link rel="icon" href="static/img/favicon.ico" type="image/x-icon">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: white;
+    }
+    .navbar {
+      background-color: #0a192f;
+    }
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+      transition: height 0.3s ease;
+    }
+    @media (min-width: 992px) {
+      .navbar-brand img {
+        height: 80px;
+      }
+    }
+
+    /* Gradient Background for all major sections */
+    .gradient-section {
+      background: linear-gradient(135deg, #0a192f, #1f4068, #162447);
+      color: white;
+      padding: 80px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      animation: fadeInDown 1.5s ease;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 15px;
+      animation: fadeInUp 1.5s ease;
+    }
+    .hero .btn {
+      margin-top: 25px;
+      padding: 12px 30px;
+      font-size: 1.1rem;
+    }
+
+    /* Services */
+    .service-card {
+      background: #ffffff;
+      color: #333;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+    .service-card h4 {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0a192f;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="/">
+        <img src="static/img/logo.png" alt="Kalixis Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="chatbot">Chatbot</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="gradient-section hero">
+    <div class="container">
+      <img src="static/img/logo.png" alt="Kalixis Logo" height="120">
+      <h1>Data. Strategy. Growth.</h1>
+      <p>Kalixis helps businesses transform with technology and data-driven decisions.</p>
+      <a href="services" class="btn btn-success">Work With Us</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="gradient-section">
+    <div class="container">
+      <h2 class="mb-5 text-center">Our Services</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card service-card p-4 shadow-sm">
+            <div class="icon mb-3 text-primary">
+              <i class="bi bi-code-slash" style="font-size: 2rem;"></i>
+            </div>
+            <h4>Web Development</h4>
+            <p>Build responsive, fast, and scalable websites tailored to your business needs.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card p-4 shadow-sm">
+            <div class="icon mb-3 text-success">
+              <i class="bi bi-bar-chart-line" style="font-size: 2rem;"></i>
+            </div>
+            <h4>Data Analytics & ML</h4>
+            <p>Turn raw data into insights with analytics and machine learning solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card p-4 shadow-sm">
+            <div class="icon mb-3 text-warning">
+              <i class="bi bi-briefcase" style="font-size: 2rem;"></i>
+            </div>
+            <h4>Business Consulting</h4>
+            <p>Develop winning strategies to grow your business in the digital age.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="gradient-section">
+    <div class="container text-center">
+      <h2>About Kalixis</h2>
+      <p class="mt-3">
+        Kalixis is a consulting firm that bridges technology and business. 
+        We deliver solutions in web development, data analytics, machine learning, 
+        and business strategy to help organizations grow.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Preview -->
+  <section class="gradient-section text-center">
+    <div class="container">
+      <h2>Let’s Work Together</h2>
+      <p>Reach out to Kalixis for custom IT and business consulting solutions.</p>
+      <a href="contact" class="btn btn-primary">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Kalixis. All Rights Reserved.</p>
+    <p>Email: contact@kalixis.com | Phone: +123 456 7890</p>
+    <p>
+      <a href="#" class="text-white me-3">LinkedIn</a>
+      <a href="#" class="text-white me-3">Twitter</a>
+      <a href="#" class="text-white">GitHub</a>
+    </p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

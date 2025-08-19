@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Kalixis</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="static/img/favicon.ico" type="image/x-icon">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: white;
+    }
+    .navbar {
+      background-color: #0a192f;
+    }
+    .navbar-brand img {
+      height: 80px; /* Bigger logo */
+    }
+    .gradient-section {
+      background: linear-gradient(135deg, #0a192f, #1f4068, #162447);
+      padding: 80px 20px;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .service-card {
+      background: #ffffff;
+      color: #333;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    }
+    footer {
+      background-color: #0a192f;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="{{ url_for('index') }}">
+        <img src="static/img/logo.png" alt="Kalixis Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="{{ url_for('index') }}">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="chatbot">Chatbot</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Services Section -->
+  <section class="gradient-section text-center">
+    <div class="container">
+      <h1>Our Services</h1>
+      <div class="row mt-5">
+        <div class="col-md-4">
+          <div class="card service-card p-4 shadow-sm">
+            <i class="bi bi-code-slash text-primary mb-3" style="font-size: 2rem;"></i>
+            <h4>Web Development</h4>
+            <p>Build responsive, fast, and scalable websites tailored to your business needs.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card p-4 shadow-sm">
+            <i class="bi bi-bar-chart-line text-success mb-3" style="font-size: 2rem;"></i>
+            <h4>Data Analytics & ML</h4>
+            <p>Turn raw data into insights with analytics and machine learning solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card p-4 shadow-sm">
+            <i class="bi bi-briefcase text-warning mb-3" style="font-size: 2rem;"></i>
+            <h4>Business Consulting</h4>
+            <p>Develop winning strategies to grow your business in the digital age.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Kalixis. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
